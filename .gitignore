@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+tmp*/
+*.log
+tools/*.exe
+tools/node_modules/
